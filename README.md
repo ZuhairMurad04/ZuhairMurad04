@@ -1,6 +1,8 @@
 # Hi, I'm Zuhair 👋
 
-I build machine learning and data projects end to end, from collecting the data to deploying the result. I also measure whether each part actually works.
+AI & Data Science graduate (BSc, Princess Sumaya University for Technology, 2026). I build machine learning and data projects end to end, from collecting the data to deploying the result. I also measure whether each part actually works.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-zuhairmurad-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zuhairmurad)
 
 ## Projects
 
@@ -19,6 +21,11 @@ Pulls air quality and weather data for 8 cities and loads it into Postgres with 
 ### 📄 [DocQA](https://github.com/ZuhairMurad04/docqa): ask questions about PDFs, with page citations
 Retrieval-augmented question answering with a labelled evaluation set. On 40 questions, combining keyword and embedding search found the right page first 85% of the time, against 62.5% for either one alone.
 **Python · BM25 · sentence-transformers · OpenAI API · Streamlit**
+
+## Education
+
+**BSc in Artificial Intelligence & Data Science**, Princess Sumaya University for Technology (PSUT), Amman, Jordan, 2026
+Coursework: Machine Learning, Data Mining & Pattern Recognition, Statistics for Data Science, Databases & Advanced SQL, Big Data Systems, NLP, Cloud & Distributed Systems
 
 ## Tools I use
 
