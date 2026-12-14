@@ -24,7 +24,7 @@ Retrieval-augmented question answering with a labelled evaluation set. On 40 que
 
 ## Education
 
-**BSc in Artificial Intelligence & Data Science**, Princess Sumaya University for Technology (PSUT), Amman, Jordan, 2026
+**BSc in Artificial Intelligence & Data Science**, Princess Sumaya University for Technology (PSUT), Amman, Jordan, 2026<br>
 Coursework: Machine Learning, Data Mining & Pattern Recognition, Statistics for Data Science, Databases & Advanced SQL, Big Data Systems, NLP, Cloud & Distributed Systems
 
 ## Tools I use
