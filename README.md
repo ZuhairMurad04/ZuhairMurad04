@@ -17,7 +17,7 @@ Pulls air quality and weather data for 8 cities and loads it into Postgres with 
 **Python · PostgreSQL · SQL · Docker · Streamlit · GitHub Actions**
 
 ### 📄 [DocQA](https://github.com/ZuhairMurad04/docqa): ask questions about PDFs, with page citations
-Retrieval-augmented question answering, evaluated on 46 labelled questions. Combining keyword and embedding search found the right page first 85% of the time, against 62.5% for either one alone.
+Retrieval-augmented question answering with a labelled evaluation set. On 40 questions, combining keyword and embedding search found the right page first 85% of the time, against 62.5% for either one alone.
 **Python · BM25 · sentence-transformers · OpenAI API · Streamlit**
 
 ## Tools I use
